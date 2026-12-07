@@ -95,3 +95,13 @@ register clicks without a load.
 
 Next read 2026-12-05 (30 days): Stay22 Hub by campaign for this site against the
 baseline above. Clicks are not bookings.
+
+## December 5 Stay22 read (recorded December 6, 2026)
+
+Source: Stay22 Hub Performance page, filtered one campaign at a time, read December 6, 2026 (about 17:30 Pacific). The Hub's 30-day window was November 6 to December 6 (GMT days), one day later than the planned November 5 to December 5.
+
+`trailheadparking_stays` (Allez link on every trailhead page): 10 clicks, 0 transactions. The campaign is registered in Stay22 Hub and the live Icehouse Canyon page serves the link with `aid=bigbearmapcom`, so the setup is correct. Tinylytics recorded 1,352 views site-wide for November 8 to December 6, 505 of them on `/adventure-pass/`.
+
+Network view for the same window (all campaigns): 404 loads, 227 views, 60 interactions, 53 clicks, 2 transactions, against the October 5 to November 5 baseline of 11 loads, 6 views, 4 interactions, 29 clicks, 0 transactions. The per-campaign click counts read a few minutes apart sum to 54, one more than the network view; treat the counts as approximate to within a click.
+
+Next read 2027-01-15. No placement change is planned; this audience is mostly day hikers.
