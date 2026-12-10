@@ -107,3 +107,10 @@ held `/angeles-closures/`, Eaton Canyon, Echo Mountain and Mount Wilson Trail
 pages are byte-identical. All in-page fragment links resolve, and the FAQ JSON-LD has
 nine questions matching the visible FAQ. Commit, deploy ID, deploy date and
 production check: pending.
+
+## Release — December 9, 2026
+
+Committed as `bec6da0` (Sitekit `be0ed3a`) and deployed as Netlify `6b1a3823485018ff6785a5fb`
+at 2026-12-10 05:26 UTC (December 9, 21:26 PST). Only /adventure-pass/ changed in the
+build; live bytes match it. Deploy day D = December 9 (Pacific), so the read compares
+December 10, 2026 to January 6, 2027 against November 11 to December 8, due January 10, 2027.
