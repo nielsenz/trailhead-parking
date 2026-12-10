@@ -42,7 +42,7 @@
         "road_access": "Paved Hwy 138; short dirt pull-in",
         "best_season": "March–June (waterfall season) is the crush",
         "address": "Seeley Creek Trail 4W07, Hwy 138, Crestline, CA 92325",
-        "official_url": "https://www.fs.usda.gov/r05/sanbernardino/recreation/trails/heart-rock-seeley-creek-trail-4w07",
+        "official_url": "https://www.fs.usda.gov/r05/johnwayne/recreation/trails/heart-rock-seeley-creek-trail-4w07",
         "verified": "July 18, 2026",
         "sections": [
           {
@@ -87,57 +87,65 @@
         "name": "Deep Creek Hot Springs Trailheads",
         "slug": "deep-creek-hot-springs",
         "region": "San Bernardino Mountains",
-        "meta_title": "Deep Creek Hot Springs Parking: Bowen Ranch vs Bradford Ridge (2026)",
-        "meta_description": "Parking for Deep Creek Hot Springs: the Bowen Ranch dirt lot ($10/person cash, rough road from Apple Valley) versus free but limited roadside parking at the Bradford Ridge Path off Hwy 173. Which to pick and what each costs.",
-        "card_summary": "Two ways in: Bowen Ranch's dirt lot ($10/person cash, rough road) or free, limited roadside at Bradford Ridge off Hwy 173.",
-        "quick_answer": "<strong>Your parking choice picks your route.</strong> <strong>Bowen Ranch</strong> (from Apple Valley): dirt lot on private ranch land, <strong>$10 per person, cash at the gate</strong>, rough dirt-road drive in, shortest hike down. <strong>Bradford Ridge Path</strong> (from Hwy 173 north of Lake Arrowhead): <strong>free</strong>, but roadside parking is limited and unsigned. Neither trailhead has water, facilities, or shade worth mentioning.",
+        "meta_title": "Deep Creek Hot Springs Parking: Bowen Ranch Road or the PCT (2026)",
+        "meta_description": "Parking for Deep Creek Hot Springs: the Bowen Ranch Road trailhead, reached across private land where a fee is charged, or the PCT from Arrowhead Lake Road. Closure order and safety first.",
+        "card_summary": "Two Forest Service routes: Bowen Ranch Road (private land, a fee is charged, steep 2½-mile descent) or the PCT from Arrowhead Lake Road (about 6 miles).",
+        "quick_answer": "<strong>The Forest Service names two ways in.</strong> <strong>Bowen Ranch Road</strong>, from Hesperia and Apple Valley: graded dirt roads to a trailhead reached across private Bowen Ranch, where <strong>a fee is charged</strong> (the Forest Service does not publish the amount), then a steep 2½-mile descent. <strong>The Pacific Crest Trail</strong> east from Arrowhead Lake Road: roughly a 6-mile hike. Neither has restrooms or drinking water, and there is no camping or campfires. <strong>Check closure order 05-12-52-25-02 first</strong> (details below). Checked December 10, 2026.",
         "badges": [
           {
-            "label": "Bowen Ranch: $10/person cash",
+            "label": "Bowen Ranch: private land, fee charged",
             "tone": "info"
           },
           {
-            "label": "Bradford Ridge: free, limited roadside",
+            "label": "PCT route: about 6 miles",
             "tone": "info"
           },
           {
-            "label": "No facilities either side",
+            "label": "No restrooms or water",
+            "tone": "warn"
+          },
+          {
+            "label": "Closure order nearby: check first",
             "tone": "warn"
           }
         ],
-        "trail_served": "Deep Creek Hot Springs (~5 mi RT either route, hard climb out)",
-        "fee": "Bowen Ranch: $10/person cash. Bradford Ridge: free (forest land)",
-        "lot_size": "Bowen Ranch: dirt ranch lot. Bradford Ridge: a handful of roadside spots",
-        "fill_time": "Weekend middays are busiest at both; weekdays easy",
-        "overflow": "None at either — this is remote country, not a lot system",
-        "tow_risk": "Keep clear of travel lanes on Hwy 173; ranch parking is at the ranch's rules",
+        "trail_served": "Deep Creek Hot Springs (2½ miles down from Bowen Ranch Road, about 950 ft to climb back out; roughly 6 miles via the PCT)",
+        "fee": "Bowen Ranch: a fee is charged to cross private land; the Forest Service does not publish the amount. PCT route: no fee listed on the Forest Service's Deep Creek page",
+        "lot_size": "Not published by the Forest Service",
+        "fill_time": "Not published by the Forest Service",
+        "overflow": "None listed by the Forest Service",
+        "tow_risk": "Bowen Ranch is private land: follow the ranch's posted rules",
         "restrooms": false,
-        "road_access": "Bowen Ranch: miles of washboard dirt from Apple Valley. Bradford Ridge: paved Hwy 173",
-        "best_season": "October–May; summer heat here is genuinely dangerous",
-        "official_url": "https://www.fs.usda.gov/r05/sanbernardino/recreation/deep-creek-hot-springs",
-        "verified": "July 18, 2026",
+        "road_access": "Bowen Ranch Road is a graded dirt road that the Forest Service says may wash out or rut after weather. The BLM Barstow Field Office (760-252-6000) gives alternate BLM routes around the ranch",
+        "best_season": "Cooler months: the Forest Service warns summer daytime temperatures can exceed 100°F",
+        "official_url": "https://www.fs.usda.gov/r05/johnwayne/recreation/deep-creek-hot-springs",
+        "verified": "December 10, 2026",
         "sections": [
           {
-            "heading": "Bowen Ranch side (Apple Valley)",
-            "body": "The most popular access crosses private Bowen Ranch: drive washboard dirt roads out of Apple Valley, pay <strong>$10 per person, cash</strong>, at the gate, park in the ranch's dirt lot, then hike ~2.5 miles down to the creek. The fee surprises people every weekend — it's private property, not a Forest Service site, so no pass covers it. Low-clearance cars survive the road but hate it.\n\nThe ranch also allows paid camping if you're making a night of it."
+            "heading": "Bowen Ranch Road (Hesperia and Apple Valley side)",
+            "body": "The Forest Service calls this the easiest access. From I-15, exit Main Street in Hesperia and go about 10 miles, turn left on Rock Springs Road for about 8 miles (it becomes Roundup Way, then graded dirt), and turn right on Bowen Ranch Road. The road crosses private Bowen Ranch, where <strong>a fee is charged</strong>; the Forest Service does not publish the amount or how to pay, so confirm at the ranch. An Adventure Pass does not cover a private-land fee. From the trailhead the trail descends steeply for 2½ miles, about 950 feet, and you climb it back out.\n\nBowen Ranch Road may wash out or rut after storms. The Forest Service notes alternate BLM routes around the ranch; the <a href=\"https://www.blm.gov/office/barstow-field-office\" rel=\"noopener\">BLM Barstow Field Office</a> (760-252-6000) has directions. Directions and GPS (34.3396, -117.1791) are from the <a href=\"https://www.fs.usda.gov/r05/johnwayne/recreation/deep-creek-hot-springs\" rel=\"noopener\">Forest Service's Deep Creek page</a>, checked December 10, 2026."
           },
           {
-            "heading": "Bradford Ridge side (Hwy 173)",
-            "body": "From the mountain side, the <strong>Bradford Ridge Path</strong> starts off Highway 173 north of Lake Arrowhead and drops ~2.6 miles to the creek. Parking is <strong>free</strong> — it's national forest — but it's informal roadside space for a handful of cars, unsigned and easy to miss. Park fully clear of the travel lanes.\n\nWhichever side you park on, read the safety notes — no shade, 100°F+ summer afternoons, and a keep-your-head-above-water rule at the springs — in the full <a href=\"https://lakearrowheadmap.com/trails/deep-creek-hot-springs/\" rel=\"noopener\">Deep Creek guide</a> on our sister site."
+            "heading": "Pacific Crest Trail (Lake Arrowhead side)",
+            "body": "The Forest Service's alternative is to hike the <strong>Pacific Crest Trail east from Arrowhead Lake Road</strong>, roughly six miles to the springs. Its Deep Creek page does not describe parking at that end, so we don't give a capacity or fee for it; read posted signs where you leave the car. No bicycles on the PCT.\n\nAn earlier version of this page described a free Bradford Ridge Path route and a $10 cash fee at Bowen Ranch. We removed both on December 10, 2026: neither appears on any Forest Service page we could find."
+          },
+          {
+            "heading": "Closure order and safety",
+            "body": "<a href=\"https://www.fs.usda.gov/r05/johnwayne/alerts/deep-creek-area-closure-aztec-falls\" rel=\"noopener\">Order 05-12-52-25-02</a>, in effect through June 7, 2027, closes land within 50 feet of Deep Creek from its Hooks Creek confluence to the Devil's Hole trailhead, plus the Splinters Cabin trailhead and picnic area, Trail 2W22 and Forest Road 3N34C. The order's map ends at Devil's Hole and does not show the springs, yet the alert lists Deep Creek Hot Springs among the sites affected while the site page reads \"Site Open\". Call the Mountaintop Ranger District at 909-382-2790 before you go.\n\nThe Forest Service warns that the pools can carry primary amoebic meningoencephalitis, a rare and sometimes fatal infection: do not drink the water and keep your head above it. There is no overnight camping, no campfires, no trash service and no restrooms. More on the hike in the <a href=\"https://lakearrowheadmap.com/trails/deep-creek-hot-springs/\" rel=\"noopener\">Deep Creek guide</a> on our sister site."
           }
         ],
         "faq": [
           {
             "q": "How much is parking for Deep Creek Hot Springs?",
-            "a": "Via Bowen Ranch: $10 per person (not per car), cash only, paid at the ranch gate. Via the Bradford Ridge Path off Highway 173: free. The springs themselves are national forest with no fee."
+            "a": "The Forest Service says a fee is charged to cross private Bowen Ranch on the Bowen Ranch Road route, but it does not publish the amount; confirm with the ranch. Its Deep Creek page lists no fee for the Pacific Crest Trail route from Arrowhead Lake Road."
           },
           {
-            "q": "Which Deep Creek trailhead has better parking?",
-            "a": "Bowen Ranch has an actual lot but a rough dirt-road drive and the $10/person fee. Bradford Ridge is free with a paved-highway approach, but only a few informal roadside spots. On a busy weekend, Bowen Ranch absorbs more cars."
+            "q": "Which way in is shorter?",
+            "a": "Bowen Ranch Road: a steep 2½-mile descent, about 950 feet, after miles of graded dirt road. The Pacific Crest Trail from Arrowhead Lake Road is roughly six miles each way."
           },
           {
             "q": "Do I need an Adventure Pass for Deep Creek?",
-            "a": "No — Bowen Ranch is private property (the $10 is their fee), and the Bradford Ridge roadside isn't a designated fee site. Neither route uses an Adventure Pass lot."
+            "a": "The Forest Service's Deep Creek page lists no Adventure Pass requirement, and the Bowen Ranch fee is a private-land fee that a pass does not cover. If you park at a posted Forest Service fee site on the way, follow its signs."
           }
         ],
         "related": [
@@ -168,7 +176,7 @@
         "meta_title": "Exploration Trail Trailhead Parking (Keller Peak Rd): Small Lot, Check Closures (2026)",
         "meta_description": "The Exploration Trail's small primitive lot sits on Keller Peak Rd just off Hwy 18 near the Deer Lick Fire Station. Adventure Pass required, no water or restrooms — and check San Bernardino NF fire-closure alerts before driving out.",
         "card_summary": "Small primitive lot on Keller Peak Rd off Hwy 18. Adventure Pass required — and check fire-closure status first.",
-        "quick_answer": "<strong>Check closure status before you drive.</strong> The trailhead lot is <strong>small and primitive</strong>, on Keller Peak Road just off Highway 18 near the Deer Lick Fire Station (Running Springs side). <a href=\"/adventure-pass/\"><strong>Adventure Pass</strong></a> on the dash, no water, no restrooms. <strong>Fire-related closures affected this area in 2026</strong> — confirm on the <a href=\"https://www.fs.usda.gov/r05/sanbernardino/alerts\" rel=\"noopener\">forest alerts page</a> first.",
+        "quick_answer": "<strong>Check closure status before you drive.</strong> The trailhead lot is <strong>small and primitive</strong>, on Keller Peak Road just off Highway 18 near the Deer Lick Fire Station (Running Springs side). <a href=\"/adventure-pass/\"><strong>Adventure Pass</strong></a> on the dash, no water, no restrooms. <strong>Fire-related closures affected this area in 2026</strong> — confirm on the <a href=\"https://www.fs.usda.gov/r05/johnwayne/alerts\" rel=\"noopener\">forest alerts page</a> first.",
         "badges": [
           {
             "label": "Check closure status",
@@ -192,12 +200,12 @@
         "restrooms": false,
         "road_access": "Paved: Hwy 18 to Keller Peak Rd, lot shortly after the turn",
         "best_season": "Late spring–fall (when open)",
-        "official_url": "https://www.fs.usda.gov/r05/sanbernardino/recreation/trails/exploration-trail-2w09x",
+        "official_url": "https://www.fs.usda.gov/r05/johnwayne/recreation/trails/exploration-trail-2w09x",
         "verified": "July 18, 2026",
         "sections": [
           {
             "heading": "Finding the lot",
-            "body": "Turn off Highway 18 onto Keller Peak Road immediately after the Deer Lick Fire Station (between Skyforest and Running Springs); the small trailhead lot is a short way down the road. USFS lists the trail as <strong>2W09X</strong>. It's primitive — no water, no restrooms, room for a handful of cars — but unlike the famous trailheads in the range, space is rarely the limiting factor.\n\nWhat is: <strong>closures</strong>. The Keller Peak area has had fire-related closures in 2026. Check the <a href=\"https://www.fs.usda.gov/r05/sanbernardino/alerts\" rel=\"noopener\">San Bernardino NF alerts page</a> or call the Mountaintop Ranger District before committing to the drive."
+            "body": "Turn off Highway 18 onto Keller Peak Road immediately after the Deer Lick Fire Station (between Skyforest and Running Springs); the small trailhead lot is a short way down the road. USFS lists the trail as <strong>2W09X</strong>. It's primitive — no water, no restrooms, room for a handful of cars — but unlike the famous trailheads in the range, space is rarely the limiting factor.\n\nWhat is: <strong>closures</strong>. The Keller Peak area has had fire-related closures in 2026. Check the <a href=\"https://www.fs.usda.gov/r05/johnwayne/alerts\" rel=\"noopener\">San Bernardino NF alerts page</a> or call the Mountaintop Ranger District before committing to the drive."
           },
           {
             "heading": "The shortcut nobody mentions",
@@ -570,7 +578,7 @@
         "road_access": "Paved: North Shore Drive (Hwy 38), 0.6 mi west of the Discovery Center",
         "best_season": "Spring–fall; the north-shore snow lingers into spring",
         "address": "40650 North Shore Drive (Highway 38), Fawnskin, CA 92333",
-        "official_url": "https://www.fs.usda.gov/r05/sanbernardino/recreation/trails/cougar-crest-trail-1e22",
+        "official_url": "https://www.fs.usda.gov/r05/johnwayne/recreation/trails/cougar-crest-trail-1e22",
         "verified": "July 18, 2026",
         "sections": [
           {
@@ -736,7 +744,7 @@
         "road_access": "Paved: Mill Creek Rd ~2.5 mi south of Hwy 18, at ~7,000 ft",
         "best_season": "Late spring–fall; snow lingers on the upper trail",
         "address": "40105 Mill Creek Road, Big Bear Lake, CA 92315",
-        "official_url": "https://www.fs.usda.gov/r05/sanbernardino/recreation/aspen-glen-picnic-area",
+        "official_url": "https://www.fs.usda.gov/r05/johnwayne/recreation/aspen-glen-picnic-area",
         "verified": "July 18, 2026",
         "sections": [
           {
@@ -811,7 +819,7 @@
         "road_access": "Paved Fern Valley Rd from downtown Idyllwild (~5 min); Hwy 243 approach has construction flag delays into winter 2026",
         "best_season": "May–October; quota applies Memorial Day–Labor Day weekends",
         "address": "24559 Fern Valley Rd, Idyllwild, CA 92549",
-        "official_url": "https://www.fs.usda.gov/r05/sanbernardino/recreation/humber-park-trailhead-parking",
+        "official_url": "https://www.fs.usda.gov/r05/johnwayne/recreation/humber-park-trailhead-parking",
         "verified": "July 18, 2026",
         "sections": [
           {
@@ -860,7 +868,7 @@
           },
           {
             "label": "Official Humber Park page (fs.usda.gov)",
-            "href": "https://www.fs.usda.gov/r05/sanbernardino/recreation/humber-park-trailhead-parking"
+            "href": "https://www.fs.usda.gov/r05/johnwayne/recreation/humber-park-trailhead-parking"
           },
           {
             "label": "All trailhead parking guides",
@@ -910,7 +918,7 @@
         "road_access": "Paved: Hwy 38 to Valley of the Falls Drive; day use sunup–sundown at the picnic area (6,080 ft)",
         "best_season": "May–October for San Gorgonio; waterfall crowds peak spring–early summer",
         "address": "Falls Picnic Area, Valley of the Falls Drive, Forest Falls, CA 92339",
-        "official_url": "https://www.fs.usda.gov/r05/sanbernardino/recreation/falls-picnic-area",
+        "official_url": "https://www.fs.usda.gov/r05/johnwayne/recreation/falls-picnic-area",
         "verified": "July 18, 2026",
         "sections": [
           {
@@ -923,7 +931,7 @@
           },
           {
             "heading": "Conditions caveat",
-            "body": "This canyon has a history: a September 2025 debris-flow event closed Highway 38 and blocked Valley of the Falls Drive for a time (fully reopened — Caltrans shows no restrictions as of July 2026), and an annually-renewed closure has applied to the area above the Big Falls viewing platform in recent years. Check the <a href=\"https://www.fs.usda.gov/r05/sanbernardino/alerts\" rel=\"noopener\">San Bernardino NF alerts page</a> and <a href=\"https://roads.dot.ca.gov/roadscell.php?roadnumber=38\" rel=\"noopener\">Caltrans SR-38 conditions</a> before a storm-season trip."
+            "body": "This canyon has a history: a September 2025 debris-flow event closed Highway 38 and blocked Valley of the Falls Drive for a time (fully reopened — Caltrans shows no restrictions as of July 2026), and an annually-renewed closure has applied to the area above the Big Falls viewing platform in recent years. Check the <a href=\"https://www.fs.usda.gov/r05/johnwayne/alerts\" rel=\"noopener\">San Bernardino NF alerts page</a> and <a href=\"https://roads.dot.ca.gov/roadscell.php?roadnumber=38\" rel=\"noopener\">Caltrans SR-38 conditions</a> before a storm-season trip."
           }
         ],
         "faq": [
@@ -959,7 +967,7 @@
           },
           {
             "label": "Official Falls Picnic Area page (fs.usda.gov)",
-            "href": "https://www.fs.usda.gov/r05/sanbernardino/recreation/falls-picnic-area"
+            "href": "https://www.fs.usda.gov/r05/johnwayne/recreation/falls-picnic-area"
           },
           {
             "label": "All trailhead parking guides",
@@ -1333,7 +1341,7 @@
           },
           {
             "heading": "Which permit, though — and this is where it gets messy",
-            "body": "The <a href=\"https://www.fs.usda.gov/r05/angeles/recreation/icehouse-canyon-saddle-icehouse-canyon\">Angeles trail page</a> says a free wilderness permit is required past the Cucamonga Wilderness boundary and is available from the brown box at the trailhead or the Mt. Baldy Visitor Center (weekends only).\n\nFor the San Bernardino National Forest portion, the <a href=\"https://www.fs.usda.gov/r05/sanbernardino/recreation/cucamonga-wilderness\">Cucamonga Wilderness page</a> directs hikers to <a href=\"https://www.sgwa.org/permits\">the San Gorgonio Wilderness Association permit system</a>, with requests up to 90 days ahead. These pages describe different forest jurisdictions; confirm coverage for your full route, especially if continuing beyond Icehouse Saddle. The trailhead box should not be assumed to cover every onward destination."
+            "body": "The <a href=\"https://www.fs.usda.gov/r05/angeles/recreation/icehouse-canyon-saddle-icehouse-canyon\">Angeles trail page</a> says a free wilderness permit is required past the Cucamonga Wilderness boundary and is available from the brown box at the trailhead or the Mt. Baldy Visitor Center (weekends only).\n\nFor the San Bernardino National Forest portion, the <a href=\"https://www.fs.usda.gov/r05/johnwayne/recreation/cucamonga-wilderness\">Cucamonga Wilderness page</a> directs hikers to <a href=\"https://www.sgwa.org/permits\">the San Gorgonio Wilderness Association permit system</a>, with requests up to 90 days ahead. These pages describe different forest jurisdictions; confirm coverage for your full route, especially if continuing beyond Icehouse Saddle. The trailhead box should not be assumed to cover every onward destination."
           },
           {
             "heading": "Parking and the seasonal closure nobody expects",
@@ -1389,7 +1397,7 @@
           },
           {
             "label": "Cucamonga Wilderness (fs.usda.gov)",
-            "href": "https://www.fs.usda.gov/r05/sanbernardino/wilderness/cucamonga-wilderness"
+            "href": "https://www.fs.usda.gov/r05/johnwayne/recreation/cucamonga-wilderness"
           }
         ],
         "alert": {
@@ -3443,7 +3451,7 @@
         "road_access": "Paved: North Shore Drive (Highway 38), near the Big Bear Discovery Center",
         "best_season": "Spring through fall; a pleasant snowshoe route in winter",
         "address": "North Shore Drive (Highway 38), Fawnskin, CA 92333",
-        "official_url": "https://www.fs.usda.gov/r05/sanbernardino",
+        "official_url": "https://www.fs.usda.gov/r05/johnwayne",
         "verified": "August 1, 2026",
         "sections": [
           {
@@ -3526,7 +3534,7 @@
         "road_access": "Unpaved: Mill Creek Rd (2N10) to 2N11, a few miles of Forest Service dirt road; high-clearance helps but isn't always required in dry conditions — impassable when muddy or snowy",
         "best_season": "Summer and early fall, once the dirt roads are dry and snow-free; roads gated/closed in winter",
         "address": "Forest Rd 2N11, south of Big Bear Lake, CA 92315",
-        "official_url": "https://www.fs.usda.gov/r05/sanbernardino",
+        "official_url": "https://www.fs.usda.gov/r05/johnwayne",
         "verified": "August 1, 2026",
         "sections": [
           {
@@ -3609,7 +3617,7 @@
         "road_access": "Paved: Highway 243, about 1 mile north of Idyllwild",
         "best_season": "Late spring through fall for the peak; snow and ice linger up high into spring (traction gear needed off-season)",
         "address": "Highway 243, ~1 mi north of Idyllwild, CA 92549",
-        "official_url": "https://www.fs.usda.gov/r05/sanbernardino",
+        "official_url": "https://www.fs.usda.gov/r05/johnwayne",
         "verified": "August 1, 2026",
         "sections": [
           {
@@ -3882,7 +3890,7 @@
         "road_access": "Paved Hwy 243 to the Marion Mountain Campground Road (4S71), then a short paved/dirt spur to the trailhead — road accessible late spring through fall, snow-gated in winter",
         "best_season": "May–October for the peak; snow and ice up high demand traction gear off-season",
         "address": "Marion Mountain Campground Rd (off Hwy 243), Idyllwild-Pine Cove, CA 92549",
-        "official_url": "https://www.fs.usda.gov/r05/sanbernardino",
+        "official_url": "https://www.fs.usda.gov/r05/johnwayne",
         "verified": "August 1, 2026",
         "sections": [
           {
@@ -4404,7 +4412,7 @@
         "road_access": "Forest Road 5S11 off Tahquitz View Drive is a steep, unpaved dirt road that can wash out — high-clearance or 4WD is recommended for the final stretch; if it's too rough or gated, park lower and add ~1–2 mi round trip on foot",
         "best_season": "Late spring through fall; the south-facing ridge dries out earlier than Devil's Slide but bakes in midsummer — carry water, there's none up top",
         "address": "South Ridge Trailhead, Forest Road 5S11 off Tahquitz View Dr, Idyllwild-Pine Cove, CA 92549",
-        "official_url": "https://www.fs.usda.gov/r05/sanbernardino",
+        "official_url": "https://www.fs.usda.gov/r05/johnwayne",
         "verified": "August 2, 2026",
         "sections": [
           {
@@ -4495,7 +4503,7 @@
         "road_access": "Paved Hwy 38 (North Shore Drive) west of Fawnskin; easy year-round access to the lot, though the trail beyond may be gated during the eagle closure",
         "best_season": "Late spring through fall, after the eagle closure lifts and before it returns; summer is hot and dry up high — carry 2+ liters of water",
         "address": "Grays Peak Trailhead, Hwy 38 (North Shore Dr), Fawnskin, CA 92333",
-        "official_url": "https://www.fs.usda.gov/r05/sanbernardino",
+        "official_url": "https://www.fs.usda.gov/r05/johnwayne",
         "verified": "August 2, 2026",
         "sections": [
           {
@@ -4590,7 +4598,7 @@
         "road_access": "From Angelus Oaks turn east off Hwy 38 onto Manzanita, then the frontage road, then Forest Road 1W07 — a dirt road where higher clearance is recommended for the final stretch",
         "best_season": "Late spring through fall; snow lingers up high into early summer, and the exposed upper trail bakes midsummer — carry plenty of water, there is none reliable en route",
         "address": "San Bernardino Peak Trailhead, Forest Rd 1W07 off Hwy 38, Angelus Oaks, CA 92305",
-        "official_url": "https://www.fs.usda.gov/r05/sanbernardino",
+        "official_url": "https://www.fs.usda.gov/r05/johnwayne",
         "verified": "August 2, 2026",
         "sections": [
           {
