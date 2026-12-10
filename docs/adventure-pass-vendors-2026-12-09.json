@@ -1,0 +1,151 @@
+{
+  "checked": "2026-12-09",
+  "checked_note": "Queried about 9:10 PM Pacific December 9, 2026 (05:10 UTC December 10); layer lastEditDate 2026-11-12T20:22:56Z.",
+  "source": "https://services1.arcgis.com/gGHDlz6USftL5Pau/arcgis/rest/services/VendorLocations_PublicVIEWLayer/FeatureServer/2",
+  "dashboard": "https://www.arcgis.com/apps/dashboards/2d1b34fe80e948c5be01b3366d14119a",
+  "totals": {
+    "layer_records": 1275,
+    "adventure_pass_records": 277,
+    "adventure_pass_active": 277,
+    "rei": 34,
+    "big5": 124
+  },
+  "removed_since_2026_09_19": [
+    {
+      "ObjectID_2026_09_19": 606,
+      "Business_Name": "Arrowbear Liquor and Deli",
+      "AddressCleaned": "32861 Hilltop Blvd, Running Springs, CA 92382",
+      "status": "not present in layer on 2026-12-09"
+    }
+  ],
+  "vendors": [
+    {
+      "ObjectID": 723,
+      "Business_Name": "Mount Baldy Lodge",
+      "AddressCleaned": "6777 Mt Baldy Rd, Mt Baldy, CA 91759-9000",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Second Vehicle Pass $5.00\nAdventure Daily Pass $5.00\nAdventure Annual Pass $30.00"
+    },
+    {
+      "ObjectID": 690,
+      "Business_Name": "Shell",
+      "AddressCleaned": "1195 W Foothill Blvd, Azusa, CA 91702",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Second Vehicle Pass $5.00\nAdventure Daily Pass $5.00\nAdventure Annual Pass $30.00"
+    },
+    {
+      "ObjectID": 695,
+      "Business_Name": "Camp Williams Café",
+      "AddressCleaned": "24210 E Fork Road #A, Azusa, CA 91702",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Daily Pass $5.00"
+    },
+    {
+      "ObjectID": 685,
+      "Business_Name": "Big Bear Visitor Center",
+      "AddressCleaned": "40824 Big Bear Blvd, Big Bear Lake, CA 92315",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Second Vehicle Pass $5.00\nAdventure Daily Pass $5.00\nAdventure Annual Pass $30.00"
+    },
+    {
+      "ObjectID": 580,
+      "Business_Name": "Big 5 Sporting Goods",
+      "AddressCleaned": "41385 Big Bear Blvd, Big Bear Lake, CA 92315",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Second Vehicle Pass $5.00\nAdventure Daily Pass $5.00\nAdventure Annual Pass $30.00"
+    },
+    {
+      "ObjectID": 719,
+      "Business_Name": "Lake Drive Hardware",
+      "AddressCleaned": "23895 Lake Drive, Crestline, CA 92325",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Second Vehicle Pass $5.00\nAdventure Daily Pass $5.00\nAdventure Annual Pass $30.00"
+    },
+    {
+      "ObjectID": 728,
+      "Business_Name": "Running Springs Fine Foods",
+      "AddressCleaned": "31987 Hilltop Blvd, Running Springs, CA 92382",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Second Vehicle Pass $5.00\nAdventure Daily Pass $5.00\nAdventure Annual Pass $30.00"
+    },
+    {
+      "ObjectID": 726,
+      "Business_Name": "Pine Cove Market",
+      "AddressCleaned": "23235 Hwy 243, Idyllwild, CA 92549",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Second Vehicle Pass $5.00\nAdventure Daily Pass $5.00\nAdventure Annual Pass $30.00"
+    },
+    {
+      "ObjectID": 712,
+      "Business_Name": "Shell",
+      "AddressCleaned": "26128 CA-243, Idyllwild-Pine Cove, CA 92549",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Daily Pass $5.00"
+    },
+    {
+      "ObjectID": 718,
+      "Business_Name": "Laguna Mt Lodge",
+      "AddressCleaned": "10678 Sunrise Hwy, Mt Laguna, CA 91948",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Second Vehicle Pass $5.00\nAdventure Daily Pass $5.00\nAdventure Annual Pass $30.00"
+    },
+    {
+      "ObjectID": 708,
+      "Business_Name": "Hafey Farms Mountain Market",
+      "AddressCleaned": "32692 Ortega Hwy, Lake Elsinore, CA 92530-6561",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Second Vehicle Pass $5.00\nAdventure Daily Pass $5.00\nAdventure Annual Pass $30.00"
+    },
+    {
+      "ObjectID": 694,
+      "Business_Name": "Descanso Trading Post",
+      "AddressCleaned": "8332 Hwy 79, Descanso, CA 91916",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Second Vehicle Pass $5.00\nAdventure Daily Pass $5.00\nAdventure Annual Pass $30.00"
+    },
+    {
+      "ObjectID": 717,
+      "Business_Name": "Julian Chamber of Commerce",
+      "AddressCleaned": "2129 Main St, Julian, CA 92036",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Second Vehicle Pass $5.00\nAdventure Daily Pass $5.00\nAdventure Annual Pass $30.00"
+    },
+    {
+      "ObjectID": 730,
+      "Business_Name": "Los Padres Forest Association - (LPFA) - Ojai Chapter",
+      "AddressCleaned": "17017 Maricopa Hwy, Ojai, CA 93023",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Second Vehicle Pass $5.00\nAdventure Daily Pass $5.00\nAdventure Annual Pass $30.00"
+    },
+    {
+      "ObjectID": 729,
+      "Business_Name": "Mt View Market and Deli",
+      "AddressCleaned": "6929 Lockwood Valley Rd, Frazier Park, CA 93225",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Second Vehicle Pass $5.00\nAdventure Daily Pass $5.00\nAdventure Annual Pass $30.00"
+    },
+    {
+      "ObjectID": 541,
+      "Business_Name": "REI",
+      "AddressCleaned": "321 Anacapa Street, Santa Barbara, CA 93101",
+      "IsActive": "Yes",
+      "ForestName": "National Forest Adventure Pass",
+      "ForestProduct": "Adventure Second Vehicle Pass $5.00\nAdventure Daily Pass $5.00\nAdventure Annual Pass $30.00"
+    }
+  ]
+}

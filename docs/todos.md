@@ -30,6 +30,15 @@ branch or imply that the San Bernardino digital pass covers other forests.
 Update both visible answers and FAQs when a fact changes, date the recheck,
 and record any treatment change in the experiment. This is a manual task.
 
+**December 9, 2026 recheck (partial; item stays open).** Rechecked the vendor
+layer, the MyScenicDrives pages and FAQ, the Big Bear Visitor Center page and the
+Recreation.gov AP21330 conditions; see the
+[December 9 source record](adventure-pass-buying-sources-2026-12-09.md).
+Arrowbear Liquor and Deli is delisted and was replaced on the guide; the other
+eight sellers are still listed. Still open: the REI product pages (blocked: 403
+and a hung connection) and the digital-pass price, which was not visible. Recorded
+in the [December 9 experiment](../experiments/2026-12-09-adventure-pass-where-to-buy.md).
+
 
 ### [x] Cedar Creek Falls closure — RESOLVED 2026-08-01
 **Logged 2026-07-20.** Forest Order #02-26-14 (San Diego River Gorge / Cedar

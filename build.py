@@ -7,14 +7,15 @@ defaults by filename — base.html, index.html and 404.html are site-specific,
 hub/detail/filter/_macros are inherited.
 """
 
-from datetime import date
 from pathlib import Path
 
 from sitekit import AffiliateProgram, Site, build
 
 from fee_sites import fee_sites
 
-CURRENT_YEAR = date.today().year
+# Year shown in titles and headings. Set by hand: bump it only after
+# re-verifying the pages. The build warns once the calendar passes it.
+CONTENT_YEAR = 2026
 
 # --- Affiliate programs ------------------------------------------------------
 # Declared here rather than hand-built in the CTA function, so an unset id
@@ -121,8 +122,8 @@ REGION_ORDER = [
 SECTIONS = {
     "trailheads": {
         "nav_label": "Trailheads",
-        "hub_title": f"Trailhead Parking, Honestly: Every Lot We Cover ({CURRENT_YEAR})",
-        "meta_title": f"Trailhead Parking Guides: Lot Sizes, Fill Times & Passes ({CURRENT_YEAR})",
+        "hub_title": f"Trailhead Parking, Honestly: Every Lot We Cover ({CONTENT_YEAR})",
+        "meta_title": f"Trailhead Parking Guides: Lot Sizes, Fill Times & Passes ({CONTENT_YEAR})",
         "meta_description": "Trailhead parking across Southern California and major national parks. How many cars each lot fits, when it fills, what pass or permit you need, and what to do when it's full.",
         "hub_intro": (
             "The hike is rarely the hard part — the lot is. Each guide below covers one "
@@ -182,6 +183,7 @@ SITE = Site(
     site_name="TrailheadParking.com",
     nav=NAV,
     sections=SECTIONS,
+    content_year=CONTENT_YEAR,
     page_filters=FILTERS,
     # Coverage spans several states; hub maps fit their own markers, so this is
     # only the fallback for a section with no coordinates at all.

@@ -34,6 +34,7 @@ the next region choice gets better.
 | 2026-08-02 built / 2026-08-03 deployed | [Batch 8 — Famous vs local trailheads](2026-08-02-batch-8-famous-vs-local.md) | A recognizable trail name may earn discovery; a smaller local cluster may earn more parking-specific visits | Read recorded November 20, 2026 in the [September 4 review](2026-09-04-review.md); `trailhead-batches-final` completed |
 | 2026-08-03 | [Stay22 lodging links](2026-08-03-stay22-affiliate-links.md) | A disclosed nearby-stays link can serve overnight trail users without changing parking recommendations | Unmeasured — awaiting campaign attribution data |
 | 2026-09-19 | [Adventure Pass buying guide](2026-09-19-adventure-pass-buying-guide.md) | Verified sellers by route and clear purchase options can grow purchase-query clicks on the existing guide | ⏳ open — first outcome read October 20 |
+| 2026-12-09 prepared | [Adventure Pass "where to buy" rewrite](2026-12-09-adventure-pass-where-to-buy.md) | Opening with the official purchase channels can lift clicks on "where to buy" variants already ranking around position 8 | Not deployed; read 28 days after deploy (January 13, 2027 if deployed by December 12) |
 
 ## Next Adventure Pass read
 
@@ -105,3 +106,16 @@ Source: Stay22 Hub Performance page, filtered one campaign at a time, read Decem
 Network view for the same window (all campaigns): 404 loads, 227 views, 60 interactions, 53 clicks, 2 transactions, against the October 5 to November 5 baseline of 11 loads, 6 views, 4 interactions, 29 clicks, 0 transactions. The per-campaign click counts read a few minutes apart sum to 54, one more than the network view; treat the counts as approximate to within a click.
 
 Next read 2027-01-15. No placement change is planned; this audience is mostly day hikers.
+
+## December 9 Adventure Pass "where to buy" rewrite (prepared, not deployed)
+
+[`/adventure-pass/`](2026-12-09-adventure-pass-where-to-buy.md) now opens with
+the official purchase channels: Forest Service offices, the vendor map (277
+active sellers, including 34 REI and 124 Big 5, checked December 9), mail order and
+the San Bernardino digital day pass. It adds the $5 second-vehicle pass, Cleveland
+and Los Padres seller groups, and the Big Pines exception, and removes one seller no
+longer listed. Baseline November 9–December 6 (final GSC): purchase filter 5 clicks /
+391 impressions / position 7.9. The page is not under an open hold;
+`adventure-pass-read` was completed November 13. The read is 28 days after deploy,
+on final data. Confounder: San Bernardino National Forest became John Wayne National
+Forest on December 7.
